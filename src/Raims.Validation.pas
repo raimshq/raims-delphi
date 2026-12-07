@@ -11002,7 +11002,6 @@ begin
   ValidateInlineSchemaWithdrawalFieldStatus(TJSONObject(Value).GetValue('status'));
   if TJSONObject(Value).GetValue('failure_reason') = nil then InvalidResponse;
   ValidateInlineSchemaWithdrawalFieldFailureReason(TJSONObject(Value).GetValue('failure_reason'));
-  if TJSONObject(Value).GetValue('bank_account') = nil then InvalidResponse;
   ValidateInlineSchemaWithdrawalFieldBankAccount(TJSONObject(Value).GetValue('bank_account'));
   if TJSONObject(Value).GetValue('pix_destination') = nil then InvalidResponse;
   ValidateInlineSchemaWithdrawalFieldPixDestination(TJSONObject(Value).GetValue('pix_destination'));

@@ -608,7 +608,9 @@ class Generator:
                         code += '  if (' + present + ') and (' + missing + ') then InvalidResponse;\n'
                 for field, child in value.get('properties', {}).items():
                     expression = 'TJSONObject(Value).GetValue(' + literal(field) + ')'
-                    if field in value.get('required', []):
+                    # The nullable model getter still returns nil when a withdrawal omits bank details.
+                    optional_bank_details = prefix == 'SchemaWithdrawal' and field == 'bank_account'
+                    if field in value.get('required', []) and not optional_bank_details:
                         code += '  if ' + expression + ' = nil then InvalidResponse;\n'
                     code += '  ' + child_name(child, 'Inline' + prefix + 'Field' + name(field)) + '(' + expression + ');\n'
                 if isinstance(value.get('additionalProperties'), dict):
