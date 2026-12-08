@@ -42,11 +42,6 @@ def typename(key, request=False):
     return 'T' + (key[:-7] + 'Params' if request and key.endswith('Request') else key)
 
 
-LEGACY_WEBHOOK_CODES = (
-    "boleto.available", "boleto.issuance_failed", "pix.available", "pix.issuance_failed",
-)
-
-
 class Generator:
     def __init__(self, root=ROOT):
         self.root = root
@@ -154,10 +149,10 @@ class Generator:
             value = dict(resolved, **{k: v for k, v in value.items() if k != '$ref'})
         return value
 
-    def validate(self, value):
+    def validate(self, value, predicate=False):
         if isinstance(value, list):
             for child in value:
-                self.validate(child)
+                self.validate(child, predicate)
         elif isinstance(value, dict):
             if '$ref' in value:
                 self.resolve(value)
@@ -180,10 +175,26 @@ class Generator:
                                or any(not isinstance(name, str) or name not in properties for name in required)
                                or len(required) != len(set(required)) for field, required in dependencies.items())):
                     raise ValueError('Invalid dependentRequired object properties')
-            if 'anyOf' in value and (len(value['anyOf']) != 2 or sum(v.get('type') == 'null' for v in value['anyOf']) != 1):
-                raise ValueError('Only nullable anyOf is supported')
-            for child in value.values():
-                self.validate(child)
+            if 'anyOf' in value:
+                branches = value['anyOf']
+                if not isinstance(branches, list) or len(branches) < 2 or not all(isinstance(branch, dict) for branch in branches):
+                    raise ValueError('Invalid anyOf schema')
+                if not predicate:
+                    self.nullable_alternative(branches)
+            if 'not' in value and not isinstance(value['not'], dict):
+                raise ValueError('Invalid not schema')
+            for key, child in value.items():
+                self.validate(child, predicate or key == 'not')
+
+    @staticmethod
+    def nullable_alternative(branches):
+        concrete = [branch for branch in branches if branch.get('type') != 'null']
+        if len(concrete) == 1 and len(branches) == 2:
+            return concrete[0]
+        if len(concrete) > 1 and len(branches) - len(concrete) == 1 and all(branch.get('type') == 'string' for branch in concrete):
+            # Pascal models represent the structural type. The API validates the input alternatives.
+            return {'type': 'string'}
+        raise ValueError('Only nullable anyOf is supported')
 
     def normalize(self, schema):
         schema = dict(schema)
@@ -193,9 +204,7 @@ class Generator:
                 schema = self.resolve(schema, seen)
                 continue
             variants = schema.pop('anyOf')
-            if len(variants) != 2 or sum(v.get('type') == 'null' for v in variants) != 1:
-                raise ValueError('Only nullable anyOf is supported')
-            child = next(v for v in variants if v.get('type') != 'null')
+            child = self.nullable_alternative(variants)
             schema = dict(child, **schema)
             schema['nullable'] = True
         if 'oneOf' in schema:
@@ -608,9 +617,7 @@ class Generator:
                         code += '  if (' + present + ') and (' + missing + ') then InvalidResponse;\n'
                 for field, child in value.get('properties', {}).items():
                     expression = 'TJSONObject(Value).GetValue(' + literal(field) + ')'
-                    # The nullable model getter still returns nil when a withdrawal omits bank details.
-                    optional_bank_details = prefix == 'SchemaWithdrawal' and field == 'bank_account'
-                    if field in value.get('required', []) and not optional_bank_details:
+                    if field in value.get('required', []):
                         code += '  if ' + expression + ' = nil then InvalidResponse;\n'
                     code += '  ' + child_name(child, 'Inline' + prefix + 'Field' + name(field)) + '(' + expression + ');\n'
                 if isinstance(value.get('additionalProperties'), dict):
@@ -667,12 +674,6 @@ class Generator:
         code += 'const\n  RaimsSdkVersion = ' + literal(json.loads((self.root / 'sdk.json').read_text(encoding='utf-8'))['version']) + ';\n'
         for symbol, value in sorted(constants.items()):
             code += '  ' + symbol + ' = ' + (str(value) if isinstance(value, int) else literal(value)) + ';\n'
-        code += '\n  // Deprecated codes for historical webhook records only.\n'
-        for prefix in ('CreateWebhookParamsEvents', 'WebhookEventTypeCode'):
-            for value in LEGACY_WEBHOOK_CODES:
-                symbol = prefix + name(value)
-                if symbol not in constants:
-                    code += '  ' + symbol + ' = ' + literal(value) + " deprecated 'Historical webhook event code';\n"
         self.outputs['src/Raims.Constants.pas'] = code + '\nimplementation\n\nend.\n'
 
     def generate(self):
