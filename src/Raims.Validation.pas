@@ -34,15 +34,9 @@ procedure ValidateInlineInlineSchemaBalanceHoldCreatedWebhookEventFieldDataField
 procedure ValidateInlineInlineSchemaBalanceHoldReleasedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBalanceHoldReleasedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBalanceHoldReleasedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldCreditDeltaCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
@@ -153,12 +147,6 @@ procedure ValidateInlineInlineSchemaPaymentLinkFieldPaymentMethodTypesItem(Value
 procedure ValidateInlineInlineSchemaPaymentLinkUpdatedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPaymentLinkUpdatedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPaymentLinkUpdatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPixRefundReceivedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPixRefundReceivedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPixRefundReceivedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
@@ -237,9 +225,6 @@ procedure ValidateInlineInlineSchemaWithdrawalDestinationChangedWebhookEventFiel
 procedure ValidateInlineInlineSchemaWithdrawalFailedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaWithdrawalFailedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaWithdrawalFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldAccountNumberMasked(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldBankCode(Value: TJSONValue); forward;
-procedure ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldBranch(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaWithdrawalFieldFailureReasonFieldCode(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaWithdrawalFieldFailureReasonFieldMessage(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaWithdrawalFieldPixDestinationFieldBankIspb(Value: TJSONValue); forward;
@@ -304,21 +289,11 @@ procedure ValidateInlineSchemaBalanceHoldReleasedWebhookEventFieldData(Value: TJ
 procedure ValidateInlineSchemaBalanceHoldReleasedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBalanceHoldReleasedWebhookEventFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBalanceHoldReleasedWebhookEventFieldType(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldData(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldEnvironment(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldType(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldData(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldType(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldData(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldType(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldData(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
@@ -707,16 +682,6 @@ procedure ValidateInlineSchemaPaymentReceiptFieldIsFiscalDocument(Value: TJSONVa
 procedure ValidateInlineSchemaPaymentReceiptFieldIsSandbox(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPaymentReceiptFieldPaidAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPaymentReceiptFieldPaymentMethod(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldData(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldEnvironment(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldType(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldData(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldId(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldType(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPixRefundReceivedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPixRefundReceivedWebhookEventFieldData(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPixRefundReceivedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
@@ -969,9 +934,6 @@ procedure ValidateInlineSchemaWithdrawalAutomaticSettingsChangedWebhookEventFiel
 procedure ValidateInlineSchemaWithdrawalAutomaticSettingsChangedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalAutomaticSettingsChangedWebhookEventFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalAutomaticSettingsChangedWebhookEventFieldType(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaWithdrawalBankAccountFieldAccountNumberMasked(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaWithdrawalBankAccountFieldBankCode(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaWithdrawalBankAccountFieldBranch(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalCompletedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalCompletedWebhookEventFieldData(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalCompletedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
@@ -1003,7 +965,6 @@ procedure ValidateInlineSchemaWithdrawalFailedWebhookEventFieldType(Value: TJSON
 procedure ValidateInlineSchemaWithdrawalFailureReasonFieldCode(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalFailureReasonFieldMessage(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalFieldAmountCents(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaWithdrawalFieldBankAccount(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalFieldCanceledAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalFieldCompletedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaWithdrawalFieldFailedAt(Value: TJSONValue); forward;
@@ -1055,9 +1016,7 @@ procedure ValidateSchemaBalance(Value: TJSONValue); forward;
 procedure ValidateSchemaBalanceForecast(Value: TJSONValue); forward;
 procedure ValidateSchemaBalanceHoldCreatedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBalanceHoldReleasedWebhookEvent(Value: TJSONValue); forward;
-procedure ValidateSchemaBoletoAvailableWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBoletoCompensatedWebhookEvent(Value: TJSONValue); forward;
-procedure ValidateSchemaBoletoIssuanceFailedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBoletoOverpaymentReceivedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBoletoPartialSettlementDetectedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaCharge(Value: TJSONValue); forward;
@@ -1131,8 +1090,6 @@ procedure ValidateSchemaPaymentLinkListResponse(Value: TJSONValue); forward;
 procedure ValidateSchemaPaymentLinkUnavailableReason(Value: TJSONValue); forward;
 procedure ValidateSchemaPaymentLinkUpdatedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaPaymentReceipt(Value: TJSONValue); forward;
-procedure ValidateSchemaPixAvailableWebhookEvent(Value: TJSONValue); forward;
-procedure ValidateSchemaPixIssuanceFailedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaPixRefundReceivedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaReceiptParty(Value: TJSONValue); forward;
 procedure ValidateSchemaRefund(Value: TJSONValue); forward;
@@ -1190,7 +1147,6 @@ procedure ValidateSchemaWebhookTestWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaWithdrawal(Value: TJSONValue); forward;
 procedure ValidateSchemaWithdrawalAcceptedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaWithdrawalAutomaticSettingsChangedWebhookEvent(Value: TJSONValue); forward;
-procedure ValidateSchemaWithdrawalBankAccount(Value: TJSONValue); forward;
 procedure ValidateSchemaWithdrawalCompletedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaWithdrawalDestination(Value: TJSONValue); forward;
 procedure ValidateSchemaWithdrawalDestinationChangedWebhookEvent(Value: TJSONValue); forward;
@@ -1340,24 +1296,6 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
-procedure ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldObject(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -1371,24 +1309,6 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldObject(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -2107,42 +2027,6 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
-procedure ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldObject(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldObject(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
 procedure ValidateInlineInlineSchemaPixRefundReceivedWebhookEventFieldDataFieldId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -2646,26 +2530,6 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
-procedure ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldAccountNumberMasked(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if Value is TJSONNull then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldBankCode(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldBranch(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if Value is TJSONNull then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
 procedure ValidateInlineInlineSchemaWithdrawalFieldFailureReasonFieldCode(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -3159,41 +3023,6 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldCreatedAt(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldData(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldId(TJSONObject(Value).GetValue('id'));
-  ValidateInlineInlineSchemaBoletoAvailableWebhookEventFieldDataFieldPaymentMethod(TJSONObject(Value).GetValue('payment_method'));
-end;
-
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldEnvironment(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoAvailableWebhookEventFieldType(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldCreatedAt(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -3224,41 +3053,6 @@ begin
 end;
 
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldType(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldCreatedAt(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldData(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldId(TJSONObject(Value).GetValue('id'));
-  ValidateInlineInlineSchemaBoletoIssuanceFailedWebhookEventFieldDataFieldPaymentMethod(TJSONObject(Value).GetValue('payment_method'));
-end;
-
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldEnvironment(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldType(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -6184,76 +5978,6 @@ begin
   if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
 end;
 
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldCreatedAt(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldData(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldId(TJSONObject(Value).GetValue('id'));
-  ValidateInlineInlineSchemaPixAvailableWebhookEventFieldDataFieldPaymentMethod(TJSONObject(Value).GetValue('payment_method'));
-end;
-
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldEnvironment(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixAvailableWebhookEventFieldType(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldCreatedAt(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldData(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldId(TJSONObject(Value).GetValue('id'));
-  ValidateInlineInlineSchemaPixIssuanceFailedWebhookEventFieldDataFieldPaymentMethod(TJSONObject(Value).GetValue('payment_method'));
-end;
-
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldEnvironment(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldId(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldType(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
 procedure ValidateInlineSchemaPixRefundReceivedWebhookEventFieldCreatedAt(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -8155,26 +7879,6 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
-procedure ValidateInlineSchemaWithdrawalBankAccountFieldAccountNumberMasked(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if Value is TJSONNull then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaWithdrawalBankAccountFieldBankCode(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaWithdrawalBankAccountFieldBranch(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if Value is TJSONNull then Exit;
-  if not RaimsIsJsonString(Value) then InvalidResponse;
-end;
-
 procedure ValidateInlineSchemaWithdrawalCompletedWebhookEventFieldCreatedAt(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -8389,19 +8093,6 @@ begin
   if Value = nil then Exit;
   if not (Value is TJSONNumber) then InvalidResponse;
   if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
-end;
-
-procedure ValidateInlineSchemaWithdrawalFieldBankAccount(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if Value is TJSONNull then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('bank_code') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldBankCode(TJSONObject(Value).GetValue('bank_code'));
-  if TJSONObject(Value).GetValue('branch') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldBranch(TJSONObject(Value).GetValue('branch'));
-  if TJSONObject(Value).GetValue('account_number_masked') = nil then InvalidResponse;
-  ValidateInlineInlineSchemaWithdrawalFieldBankAccountFieldAccountNumberMasked(TJSONObject(Value).GetValue('account_number_masked'));
 end;
 
 procedure ValidateInlineSchemaWithdrawalFieldCanceledAt(Value: TJSONValue);
@@ -8909,22 +8600,6 @@ begin
   ValidateInlineSchemaBalanceHoldReleasedWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
 end;
 
-procedure ValidateSchemaBoletoAvailableWebhookEvent(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoAvailableWebhookEventFieldId(TJSONObject(Value).GetValue('id'));
-  if TJSONObject(Value).GetValue('type') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoAvailableWebhookEventFieldType(TJSONObject(Value).GetValue('type'));
-  if TJSONObject(Value).GetValue('created_at') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoAvailableWebhookEventFieldCreatedAt(TJSONObject(Value).GetValue('created_at'));
-  if TJSONObject(Value).GetValue('environment') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoAvailableWebhookEventFieldEnvironment(TJSONObject(Value).GetValue('environment'));
-  if TJSONObject(Value).GetValue('data') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoAvailableWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
-end;
-
 procedure ValidateSchemaBoletoCompensatedWebhookEvent(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -8939,22 +8614,6 @@ begin
   ValidateInlineSchemaBoletoCompensatedWebhookEventFieldEnvironment(TJSONObject(Value).GetValue('environment'));
   if TJSONObject(Value).GetValue('data') = nil then InvalidResponse;
   ValidateInlineSchemaBoletoCompensatedWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
-end;
-
-procedure ValidateSchemaBoletoIssuanceFailedWebhookEvent(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldId(TJSONObject(Value).GetValue('id'));
-  if TJSONObject(Value).GetValue('type') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldType(TJSONObject(Value).GetValue('type'));
-  if TJSONObject(Value).GetValue('created_at') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldCreatedAt(TJSONObject(Value).GetValue('created_at'));
-  if TJSONObject(Value).GetValue('environment') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldEnvironment(TJSONObject(Value).GetValue('environment'));
-  if TJSONObject(Value).GetValue('data') = nil then InvalidResponse;
-  ValidateInlineSchemaBoletoIssuanceFailedWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
 end;
 
 procedure ValidateSchemaBoletoOverpaymentReceivedWebhookEvent(Value: TJSONValue);
@@ -10170,38 +9829,6 @@ begin
   ValidateInlineSchemaPaymentReceiptFieldEndToEndId(TJSONObject(Value).GetValue('end_to_end_id'));
 end;
 
-procedure ValidateSchemaPixAvailableWebhookEvent(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineSchemaPixAvailableWebhookEventFieldId(TJSONObject(Value).GetValue('id'));
-  if TJSONObject(Value).GetValue('type') = nil then InvalidResponse;
-  ValidateInlineSchemaPixAvailableWebhookEventFieldType(TJSONObject(Value).GetValue('type'));
-  if TJSONObject(Value).GetValue('created_at') = nil then InvalidResponse;
-  ValidateInlineSchemaPixAvailableWebhookEventFieldCreatedAt(TJSONObject(Value).GetValue('created_at'));
-  if TJSONObject(Value).GetValue('environment') = nil then InvalidResponse;
-  ValidateInlineSchemaPixAvailableWebhookEventFieldEnvironment(TJSONObject(Value).GetValue('environment'));
-  if TJSONObject(Value).GetValue('data') = nil then InvalidResponse;
-  ValidateInlineSchemaPixAvailableWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
-end;
-
-procedure ValidateSchemaPixIssuanceFailedWebhookEvent(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
-  ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldId(TJSONObject(Value).GetValue('id'));
-  if TJSONObject(Value).GetValue('type') = nil then InvalidResponse;
-  ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldType(TJSONObject(Value).GetValue('type'));
-  if TJSONObject(Value).GetValue('created_at') = nil then InvalidResponse;
-  ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldCreatedAt(TJSONObject(Value).GetValue('created_at'));
-  if TJSONObject(Value).GetValue('environment') = nil then InvalidResponse;
-  ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldEnvironment(TJSONObject(Value).GetValue('environment'));
-  if TJSONObject(Value).GetValue('data') = nil then InvalidResponse;
-  ValidateInlineSchemaPixIssuanceFailedWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
-end;
-
 procedure ValidateSchemaPixRefundReceivedWebhookEvent(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -11002,7 +10629,6 @@ begin
   ValidateInlineSchemaWithdrawalFieldStatus(TJSONObject(Value).GetValue('status'));
   if TJSONObject(Value).GetValue('failure_reason') = nil then InvalidResponse;
   ValidateInlineSchemaWithdrawalFieldFailureReason(TJSONObject(Value).GetValue('failure_reason'));
-  ValidateInlineSchemaWithdrawalFieldBankAccount(TJSONObject(Value).GetValue('bank_account'));
   if TJSONObject(Value).GetValue('pix_destination') = nil then InvalidResponse;
   ValidateInlineSchemaWithdrawalFieldPixDestination(TJSONObject(Value).GetValue('pix_destination'));
   if TJSONObject(Value).GetValue('requested_at') = nil then InvalidResponse;
@@ -11045,18 +10671,6 @@ begin
   ValidateInlineSchemaWithdrawalAutomaticSettingsChangedWebhookEventFieldEnvironment(TJSONObject(Value).GetValue('environment'));
   if TJSONObject(Value).GetValue('data') = nil then InvalidResponse;
   ValidateInlineSchemaWithdrawalAutomaticSettingsChangedWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
-end;
-
-procedure ValidateSchemaWithdrawalBankAccount(Value: TJSONValue);
-begin
-  if Value = nil then Exit;
-  if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('bank_code') = nil then InvalidResponse;
-  ValidateInlineSchemaWithdrawalBankAccountFieldBankCode(TJSONObject(Value).GetValue('bank_code'));
-  if TJSONObject(Value).GetValue('branch') = nil then InvalidResponse;
-  ValidateInlineSchemaWithdrawalBankAccountFieldBranch(TJSONObject(Value).GetValue('branch'));
-  if TJSONObject(Value).GetValue('account_number_masked') = nil then InvalidResponse;
-  ValidateInlineSchemaWithdrawalBankAccountFieldAccountNumberMasked(TJSONObject(Value).GetValue('account_number_masked'));
 end;
 
 procedure ValidateSchemaWithdrawalCompletedWebhookEvent(Value: TJSONValue);

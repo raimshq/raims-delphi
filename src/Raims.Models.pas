@@ -19,9 +19,7 @@ type
   TBalanceForecast = class;
   TBalanceHoldCreatedWebhookEvent = class;
   TBalanceHoldReleasedWebhookEvent = class;
-  TBoletoAvailableWebhookEvent = class;
   TBoletoCompensatedWebhookEvent = class;
-  TBoletoIssuanceFailedWebhookEvent = class;
   TBoletoOverpaymentReceivedWebhookEvent = class;
   TBoletoPartialSettlementDetectedWebhookEvent = class;
   TCharge = class;
@@ -84,8 +82,6 @@ type
   TPaymentLinkUnavailableReason = class;
   TPaymentLinkUpdatedWebhookEvent = class;
   TPaymentReceipt = class;
-  TPixAvailableWebhookEvent = class;
-  TPixIssuanceFailedWebhookEvent = class;
   TPixRefundReceivedWebhookEvent = class;
   TReceiptParty = class;
   TRefund = class;
@@ -132,7 +128,6 @@ type
   TWithdrawal = class;
   TWithdrawalAcceptedWebhookEvent = class;
   TWithdrawalAutomaticSettingsChangedWebhookEvent = class;
-  TWithdrawalBankAccount = class;
   TWithdrawalCompletedWebhookEvent = class;
   TWithdrawalDestination = class;
   TWithdrawalDestinationChangedWebhookEvent = class;
@@ -292,37 +287,7 @@ type
     property Data: TJSONObject read ReadData;
   end;
 
-  TBoletoAvailableWebhookEvent = class(TRaimsResource)
-  private
-    function ReadId: string;
-    function ReadType: string;
-    function ReadCreatedAt: string;
-    function ReadEnvironment: string;
-    function ReadData: TJSONObject;
-  public
-    property Id: string read ReadId;
-    property &Type: string read ReadType;
-    property CreatedAt: string read ReadCreatedAt;
-    property Environment: string read ReadEnvironment;
-    property Data: TJSONObject read ReadData;
-  end;
-
   TBoletoCompensatedWebhookEvent = class(TRaimsResource)
-  private
-    function ReadId: string;
-    function ReadType: string;
-    function ReadCreatedAt: string;
-    function ReadEnvironment: string;
-    function ReadData: TJSONObject;
-  public
-    property Id: string read ReadId;
-    property &Type: string read ReadType;
-    property CreatedAt: string read ReadCreatedAt;
-    property Environment: string read ReadEnvironment;
-    property Data: TJSONObject read ReadData;
-  end;
-
-  TBoletoIssuanceFailedWebhookEvent = class(TRaimsResource)
   private
     function ReadId: string;
     function ReadType: string;
@@ -1359,36 +1324,6 @@ type
     property EndToEndId: string read ReadEndToEndId;
   end;
 
-  TPixAvailableWebhookEvent = class(TRaimsResource)
-  private
-    function ReadId: string;
-    function ReadType: string;
-    function ReadCreatedAt: string;
-    function ReadEnvironment: string;
-    function ReadData: TJSONObject;
-  public
-    property Id: string read ReadId;
-    property &Type: string read ReadType;
-    property CreatedAt: string read ReadCreatedAt;
-    property Environment: string read ReadEnvironment;
-    property Data: TJSONObject read ReadData;
-  end;
-
-  TPixIssuanceFailedWebhookEvent = class(TRaimsResource)
-  private
-    function ReadId: string;
-    function ReadType: string;
-    function ReadCreatedAt: string;
-    function ReadEnvironment: string;
-    function ReadData: TJSONObject;
-  public
-    property Id: string read ReadId;
-    property &Type: string read ReadType;
-    property CreatedAt: string read ReadCreatedAt;
-    property Environment: string read ReadEnvironment;
-    property Data: TJSONObject read ReadData;
-  end;
-
   TPixRefundReceivedWebhookEvent = class(TRaimsResource)
   private
     function ReadId: string;
@@ -2038,7 +1973,6 @@ type
     function ReadNetAmountCents: Int64;
     function ReadStatus: string;
     function ReadFailureReason: TWithdrawalFailureReason;
-    function ReadBankAccount: TWithdrawalBankAccount;
     function ReadPixDestination: TWithdrawalPixDestination;
     function ReadRequestedAt: Int64;
     function ReadCompletedAt: Int64;
@@ -2051,7 +1985,6 @@ type
     property NetAmountCents: Int64 read ReadNetAmountCents;
     property Status: string read ReadStatus;
     property FailureReason: TWithdrawalFailureReason read ReadFailureReason;
-    property BankAccount: TWithdrawalBankAccount read ReadBankAccount;
     property PixDestination: TWithdrawalPixDestination read ReadPixDestination;
     property RequestedAt: Int64 read ReadRequestedAt;
     property CompletedAt: Int64 read ReadCompletedAt;
@@ -2087,17 +2020,6 @@ type
     property CreatedAt: string read ReadCreatedAt;
     property Environment: string read ReadEnvironment;
     property Data: TJSONObject read ReadData;
-  end;
-
-  TWithdrawalBankAccount = class(TRaimsResource)
-  private
-    function ReadBankCode: string;
-    function ReadBranch: string;
-    function ReadAccountNumberMasked: string;
-  public
-    property BankCode: string read ReadBankCode;
-    property Branch: string read ReadBranch;
-    property AccountNumberMasked: string read ReadAccountNumberMasked;
   end;
 
   TWithdrawalCompletedWebhookEvent = class(TRaimsResource)
@@ -2549,31 +2471,6 @@ begin
   Result := GetObject('data');
 end;
 
-function TBoletoAvailableWebhookEvent.ReadId: string;
-begin
-  Result := GetString('id');
-end;
-
-function TBoletoAvailableWebhookEvent.ReadType: string;
-begin
-  Result := GetString('type');
-end;
-
-function TBoletoAvailableWebhookEvent.ReadCreatedAt: string;
-begin
-  Result := GetString('created_at');
-end;
-
-function TBoletoAvailableWebhookEvent.ReadEnvironment: string;
-begin
-  Result := GetString('environment');
-end;
-
-function TBoletoAvailableWebhookEvent.ReadData: TJSONObject;
-begin
-  Result := GetObject('data');
-end;
-
 function TBoletoCompensatedWebhookEvent.ReadId: string;
 begin
   Result := GetString('id');
@@ -2595,31 +2492,6 @@ begin
 end;
 
 function TBoletoCompensatedWebhookEvent.ReadData: TJSONObject;
-begin
-  Result := GetObject('data');
-end;
-
-function TBoletoIssuanceFailedWebhookEvent.ReadId: string;
-begin
-  Result := GetString('id');
-end;
-
-function TBoletoIssuanceFailedWebhookEvent.ReadType: string;
-begin
-  Result := GetString('type');
-end;
-
-function TBoletoIssuanceFailedWebhookEvent.ReadCreatedAt: string;
-begin
-  Result := GetString('created_at');
-end;
-
-function TBoletoIssuanceFailedWebhookEvent.ReadEnvironment: string;
-begin
-  Result := GetString('environment');
-end;
-
-function TBoletoIssuanceFailedWebhookEvent.ReadData: TJSONObject;
 begin
   Result := GetObject('data');
 end;
@@ -4760,56 +4632,6 @@ begin
   Result := GetString('end_to_end_id');
 end;
 
-function TPixAvailableWebhookEvent.ReadId: string;
-begin
-  Result := GetString('id');
-end;
-
-function TPixAvailableWebhookEvent.ReadType: string;
-begin
-  Result := GetString('type');
-end;
-
-function TPixAvailableWebhookEvent.ReadCreatedAt: string;
-begin
-  Result := GetString('created_at');
-end;
-
-function TPixAvailableWebhookEvent.ReadEnvironment: string;
-begin
-  Result := GetString('environment');
-end;
-
-function TPixAvailableWebhookEvent.ReadData: TJSONObject;
-begin
-  Result := GetObject('data');
-end;
-
-function TPixIssuanceFailedWebhookEvent.ReadId: string;
-begin
-  Result := GetString('id');
-end;
-
-function TPixIssuanceFailedWebhookEvent.ReadType: string;
-begin
-  Result := GetString('type');
-end;
-
-function TPixIssuanceFailedWebhookEvent.ReadCreatedAt: string;
-begin
-  Result := GetString('created_at');
-end;
-
-function TPixIssuanceFailedWebhookEvent.ReadEnvironment: string;
-begin
-  Result := GetString('environment');
-end;
-
-function TPixIssuanceFailedWebhookEvent.ReadData: TJSONObject;
-begin
-  Result := GetObject('data');
-end;
-
 function TPixRefundReceivedWebhookEvent.ReadId: string;
 begin
   Result := GetString('id');
@@ -6163,17 +5985,6 @@ begin
     Result := TWithdrawalFailureReason.Create(Value);
 end;
 
-function TWithdrawal.ReadBankAccount: TWithdrawalBankAccount;
-var
-  Value: TJSONObject;
-begin
-  Value := GetObject('bank_account');
-  if Value = nil then
-    Result := nil
-  else
-    Result := TWithdrawalBankAccount.Create(Value);
-end;
-
 function TWithdrawal.ReadPixDestination: TWithdrawalPixDestination;
 var
   Value: TJSONObject;
@@ -6253,21 +6064,6 @@ end;
 function TWithdrawalAutomaticSettingsChangedWebhookEvent.ReadData: TJSONObject;
 begin
   Result := GetObject('data');
-end;
-
-function TWithdrawalBankAccount.ReadBankCode: string;
-begin
-  Result := GetString('bank_code');
-end;
-
-function TWithdrawalBankAccount.ReadBranch: string;
-begin
-  Result := GetString('branch');
-end;
-
-function TWithdrawalBankAccount.ReadAccountNumberMasked: string;
-begin
-  Result := GetString('account_number_masked');
 end;
 
 function TWithdrawalCompletedWebhookEvent.ReadId: string;
