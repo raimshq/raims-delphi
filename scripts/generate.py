@@ -42,6 +42,74 @@ def typename(key, request=False):
     return 'T' + (key[:-7] + 'Params' if request and key.endswith('Request') else key)
 
 
+def webhook_assertions(spec):
+    """Identify assertions retained in webhook contracts outside the HTTP type projection."""
+    known = {
+        "BoletoCompensatedWebhookEvent",
+        "BoletoPartialSettlementDetectedWebhookEvent",
+        "ChargeFullyRefundedWebhookEvent",
+        "ChargePaidWebhookEvent",
+        "ChargePartiallyRefundedWebhookEvent",
+        "DisputeClosedWebhookEvent",
+        "DisputeOpenedWebhookEvent",
+        "DisputeUpdatedWebhookEvent",
+        "StatementCreatedWebhookEvent",
+        "WithdrawalAutomaticSettingsChangedWebhookEvent",
+    }
+    candidates = {}
+    for name in known & spec["components"]["schemas"].keys():
+        schema = spec["components"]["schemas"][name]
+        data = schema.get("properties", {}).get("data", {})
+        assertions = []
+        if "dependentSchemas" in data:
+            dependencies = data["dependentSchemas"]
+            if (not isinstance(dependencies, dict) or not dependencies
+                    or any(field not in data.get("properties", {}) or not isinstance(value, dict)
+                           for field, value in dependencies.items())):
+                raise ValueError("Invalid webhook schema dependencies: " + name)
+            assertions.append(dependencies)
+        if name == "ChargePaidWebhookEvent" and ("if" in schema or "then" in schema):
+            if not all(isinstance(schema.get(key), dict) for key in ("if", "then")):
+                raise ValueError("Expected both charge webhook conditions")
+            assertions.extend(schema[key] for key in ("if", "then"))
+        if assertions:
+            candidates[name] = assertions
+    if not candidates:
+        return set()
+
+    def referenced_schemas(root):
+        seen = set()
+        pending = [root]
+        while pending:
+            value = pending.pop()
+            if isinstance(value, list):
+                pending.extend(value)
+            elif isinstance(value, dict):
+                reference = value.get("$ref")
+                if reference is not None and (not isinstance(reference, str) or not reference.startswith("#/")):
+                    raise ValueError("Only local OpenAPI references are supported.")
+                if reference is not None and reference not in seen:
+                    seen.add(reference)
+                    target = spec
+                    for segment in reference[2:].split("/"):
+                        target = target[segment.replace("~1", "/").replace("~0", "~")]
+                    pending.append(target)
+                pending.extend(value.values())
+        prefix = "#/components/schemas/"
+        return {
+            reference[len(prefix):].split("/", 1)[0]
+            for reference in seen
+            if reference.startswith(prefix)
+        }
+
+    webhook_schemas = referenced_schemas(spec.get("webhooks", {}))
+    http_schemas = referenced_schemas(spec["paths"])
+    invalid = candidates.keys() - (webhook_schemas - http_schemas)
+    if invalid:
+        raise ValueError("Webhook predicates require an event-only schema: " + ", ".join(sorted(invalid)))
+    return {id(assertion) for assertions in candidates.values() for assertion in assertions}
+
+
 class Generator:
     def __init__(self, root=ROOT):
         self.root = root
@@ -68,6 +136,7 @@ class Generator:
         self.services = json.loads((root / 'contracts/service-map.json').read_text(encoding='utf-8-sig'))
         self.operations = {}
         self.input_schemas = set()
+        self.webhook_assertion_nodes = webhook_assertions(self.spec)
         self.validate(self.spec)
         for path, item in self.spec['paths'].items():
             for method, operation in item.items():
@@ -150,10 +219,15 @@ class Generator:
         return value
 
     def validate(self, value, predicate=False):
+        if id(value) in self.webhook_assertion_nodes:
+            return
         if isinstance(value, list):
             for child in value:
                 self.validate(child, predicate)
         elif isinstance(value, dict):
+            for key in ("dependentSchemas", "if", "then", "else"):
+                if key in value and id(value[key]) not in self.webhook_assertion_nodes:
+                    raise ValueError("Unsupported schema predicate outside webhook metadata: " + key)
             if '$ref' in value:
                 self.resolve(value)
             if 'allOf' in value:
