@@ -1,7 +1,7 @@
 {
   "api_version": "1.0.0",
-  "sha256": "159a93fb2611e79e948afceee261e03b282e1e5007df471e158648061a9cfb8a",
-  "revision": "2baeeae3fbd0d19bf10afa008ae7c050b5647bcb",
+  "sha256": "67a0687f7f69f9908a87ce8c652cd597a10eab676429bd2b1eab1f8ac4ebb476",
+  "revision": "624ea75ad77456ee88aa13d1ea0794574d359055",
   "operations": [
     {
       "id": "GetAccountFees",
@@ -1862,7 +1862,7 @@
             "type": "string",
             "format": "uuid",
             "pattern": "^(?!00000000-0000-0000-0000-000000000000$)[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
-            "example": "d36ffb51-e0c6-8a8f-904d-e426cc0b76bb"
+            "example": "608bdfab-f0e2-84a4-8554-028dcb9b2e4b"
           },
           "description": "Filtra as entregas de um evento pelo seu identificador. Inclui as entregas originais e os reenvios desse evento. Mantenha o valor ao navegar por cursor."
         },
@@ -1893,7 +1893,7 @@
             "format": "int64",
             "minimum": 0,
             "maximum": 253402300799,
-            "example": 1792281600
+            "example": 1792067400
           },
           "description": "Inclui entregas criadas a partir deste instante, em segundos Unix UTC. O filtro considera a criação da entrega, não a data do evento original."
         },
@@ -1906,7 +1906,7 @@
             "format": "int64",
             "minimum": 0,
             "maximum": 253402300799,
-            "example": 1792368000
+            "example": 1792153800
           },
           "description": "Inclui entregas criadas até este instante, em segundos Unix UTC. O filtro considera a criação da entrega, não o horário da última tentativa."
         }
@@ -2245,7 +2245,7 @@
           "schema": {
             "type": "string",
             "maxLength": 128,
-            "example": "ch_3AbHiWSrsZBoaTg47OcMzC"
+            "example": "ch_2esdOhHw8BFarL6TfOwh6"
           },
           "description": "Filtra pelo identificador público em data.id no corpo do evento."
         },
@@ -2271,7 +2271,7 @@
             "format": "int64",
             "minimum": 0,
             "maximum": 253402300799,
-            "example": 1791936000
+            "example": 1792153800
           },
           "description": "Filtra eventos criados até este instante, inclusive, em segundos Unix UTC. Se informar created_gte, este valor deve ser maior ou igual a ele."
         }
@@ -2303,7 +2303,7 @@
             "type": "string",
             "format": "uuid",
             "pattern": "^(?!00000000-0000-0000-0000-000000000000$)[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
-            "example": "d36ffb51-e0c6-8a8f-904d-e426cc0b76bb"
+            "example": "608bdfab-f0e2-84a4-8554-028dcb9b2e4b"
           },
           "description": "Identificador do evento, retornado no histórico de eventos ou nos dados de uma entrega."
         }
@@ -2335,7 +2335,7 @@
             "type": "string",
             "format": "uuid",
             "pattern": "^(?!00000000-0000-0000-0000-000000000000$)[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
-            "example": "01113f18-d275-8b6f-ab82-70b8860938da"
+            "example": "608bdfab-f0e2-84a4-8554-028dcb9b2e4b"
           },
           "description": "Identificador do evento original que será enviado ao webhook escolhido."
         }
@@ -2649,7 +2649,7 @@
             "type": "string",
             "pattern": "^whk_[A-Za-z0-9]+$",
             "maxLength": 26,
-            "example": "whk_1AbXiWSrsCBoaTg47OcMzC"
+            "example": "whk_ACqjPvCD3zP28ZlveXuTA"
           },
           "description": "Identificador do webhook, recebido no cadastro ou na listagem."
         }
