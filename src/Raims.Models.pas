@@ -73,6 +73,8 @@ type
   TErrorResponse = class;
   TFieldError = class;
   TFinancialDocument = class;
+  TForbiddenError = class;
+  TForbiddenErrorResponse = class;
   TPaymentLink = class;
   TPaymentLinkCreatedWebhookEvent = class;
   TPaymentLinkDetails = class;
@@ -1165,6 +1167,26 @@ type
   public
     property Url: string read ReadUrl;
     property ExpiresAt: Int64 read ReadExpiresAt;
+  end;
+
+  TForbiddenError = class(TRaimsResource)
+  private
+    function ReadMissingPermissions: TArray<string>;
+    function ReadCode: string;
+    function ReadMessage: string;
+    function ReadDetails: TArray<TFieldError>;
+  public
+    property MissingPermissions: TArray<string> read ReadMissingPermissions;
+    property Code: string read ReadCode;
+    property Message: string read ReadMessage;
+    property Details: TArray<TFieldError> read ReadDetails;
+  end;
+
+  TForbiddenErrorResponse = class(TRaimsResource)
+  private
+    function ReadError: TForbiddenError;
+  public
+    property Error: TForbiddenError read ReadError;
   end;
 
   TPaymentLink = class(TRaimsResource)
@@ -4267,6 +4289,67 @@ end;
 function TFinancialDocument.ReadExpiresAt: Int64;
 begin
   Result := GetInt64('expires_at');
+end;
+
+function TForbiddenError.ReadMissingPermissions: TArray<string>;
+var
+  Values: TJSONArray;
+  Index: Integer;
+begin
+  Result := nil;
+  Values := GetArray('missing_permissions');
+  if Values = nil then Exit;
+  SetLength(Result, Values.Count);
+  for Index := 0 to Values.Count - 1 do
+    begin
+    if not RaimsIsJsonString(Values.Items[Index]) then
+      raise EConvertError.Create('Unexpected JSON array item type');
+    Result[Index] := Values.Items[Index].Value;
+  end;
+end;
+
+function TForbiddenError.ReadCode: string;
+begin
+  Result := GetString('code');
+end;
+
+function TForbiddenError.ReadMessage: string;
+begin
+  Result := GetString('message');
+end;
+
+function TForbiddenError.ReadDetails: TArray<TFieldError>;
+var
+  Values: TJSONArray;
+  Index: Integer;
+begin
+  Result := nil;
+  Values := GetArray('details');
+  if Values = nil then Exit;
+  SetLength(Result, Values.Count);
+  try
+    for Index := 0 to Values.Count - 1 do
+      begin
+      if not (Values.Items[Index] is TJSONObject) then
+        raise EConvertError.Create('Expected a JSON object in details');
+      Result[Index] := TFieldError.Create(TJSONObject(Values.Items[Index]));
+    end;
+  except
+    for Index := 0 to Length(Result) - 1 do
+      Result[Index].Free;
+    raise;
+  end;
+end;
+
+function TForbiddenErrorResponse.ReadError: TForbiddenError;
+var
+  Value: TJSONObject;
+begin
+  Value := GetObject('error');
+  if Value = nil then
+    Result := nil
+  else
+    Result := TForbiddenError.Create(Value);
 end;
 
 function TPaymentLink.ReadId: string;

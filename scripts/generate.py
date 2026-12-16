@@ -110,6 +110,29 @@ def webhook_assertions(spec):
     return {id(assertion) for assertions in candidates.values() for assertion in assertions}
 
 
+def has_presence_guards(schema):
+    """Recognize conjunctions of mutually exclusive pairs of declared object fields."""
+    clauses = schema["allOf"]
+    properties = schema.get("properties")
+    if schema.get("type") != "object" or not isinstance(properties, dict):
+        return False
+    if not isinstance(clauses, list) or not clauses:
+        return False
+    for clause in clauses:
+        if not isinstance(clause, dict) or set(clause) != {"not"}:
+            return False
+        exclusion = clause["not"]
+        if not isinstance(exclusion, dict) or set(exclusion) != {"required"}:
+            return False
+        fields = exclusion["required"]
+        if not isinstance(fields, list) or len(fields) != 2:
+            return False
+        left, right = fields
+        if left == right or any(not isinstance(field, str) or field not in properties for field in fields):
+            return False
+    return True
+
+
 class Generator:
     def __init__(self, root=ROOT):
         self.root = root
@@ -230,7 +253,7 @@ class Generator:
                     raise ValueError("Unsupported schema predicate outside webhook metadata: " + key)
             if '$ref' in value:
                 self.resolve(value)
-            if 'allOf' in value:
+            if 'allOf' in value and not has_presence_guards(value):
                 raise ValueError('Unsupported schema composition')
             if 'oneOf' in value:
                 variants = value['oneOf']

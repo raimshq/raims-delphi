@@ -61,6 +61,7 @@ procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldD
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldProviderUpdatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
@@ -72,6 +73,7 @@ procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDa
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldStatementId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
@@ -81,6 +83,7 @@ procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventF
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldObservedAmountCents(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldProviderUpdatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldRemainingAmountCents(Value: TJSONValue); forward;
@@ -92,6 +95,7 @@ procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldFail
 procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedFieldMetadataValue(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedFieldPaymentMethodTypesItem(Value: TJSONValue); forward;
@@ -102,6 +106,7 @@ procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldDueDa
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldPaymentLinkId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldPaymentMethodTypes(Value: TJSONValue); forward;
@@ -111,6 +116,7 @@ procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldDueDa
 procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
@@ -119,6 +125,7 @@ procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldFailur
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFieldMetadataValue(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFieldPaymentMethodTypesItem(Value: TJSONValue); forward;
@@ -132,6 +139,7 @@ procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFiel
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldRefundAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldRefundId(Value: TJSONValue); forward;
@@ -154,6 +162,7 @@ procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldId(Value
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldNetAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldPaidAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldPaymentLinkId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
@@ -166,6 +175,7 @@ procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldData
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldRefundAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldRefundId(Value: TJSONValue); forward;
@@ -191,6 +201,7 @@ procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEve
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldPaymentLinkId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldPixExpiresAt(Value: TJSONValue); forward;
@@ -198,6 +209,7 @@ procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventF
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldPaymentLinkId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldChangedFields(Value: TJSONValue); forward;
@@ -206,8 +218,11 @@ procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldId(Va
 procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldIntegrationReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldIntegrationReferenceCleared(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldOrderReferenceCleared(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaCheckoutSettingsFieldPaymentMethodTypesItem(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataFieldWebhookOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataValue(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaCreateChargeRequestFieldPaymentMethodTypesItem(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaCreateCustomerRequestFieldMetadataValue(Value: TJSONValue); forward;
@@ -248,6 +263,7 @@ procedure ValidateInlineInlineSchemaDisputeClosedWebhookEventFieldDataFieldStatu
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldBlockedDeltaCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldDebitedAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldFinancialAt(Value: TJSONValue); forward;
@@ -289,6 +305,7 @@ procedure ValidateInlineInlineSchemaDisputeUpdatedWebhookEventFieldDataFieldReas
 procedure ValidateInlineInlineSchemaDisputeUpdatedWebhookEventFieldDataFieldRefundRejectionReasonCode(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeUpdatedWebhookEventFieldDataFieldRefundRequestDeadlineAt(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaDisputeUpdatedWebhookEventFieldDataFieldStatus(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaForbiddenErrorFieldMissingPermissionsItem(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPaymentLinkCreatedWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPaymentLinkCreatedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaPaymentLinkCreatedWebhookEventFieldDataFieldIsActive(Value: TJSONValue); forward;
@@ -320,6 +337,7 @@ procedure ValidateInlineInlineSchemaPixRefundReceivedWebhookEventFieldDataFieldS
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
@@ -327,6 +345,7 @@ procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldPaym
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldFinancialAt(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
@@ -342,6 +361,7 @@ procedure ValidateInlineInlineSchemaRefundEligibilityFieldReasonFieldMessage(Val
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldFailureReasonCode(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
@@ -352,6 +372,7 @@ procedure ValidateInlineInlineSchemaRefundFieldFailureReasonFieldMessage(Value: 
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldDispatchedAt(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
@@ -360,6 +381,7 @@ procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFiel
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldCurrency(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
@@ -391,6 +413,7 @@ procedure ValidateInlineInlineSchemaTedReceivedWebhookEventFieldDataFieldId(Valu
 procedure ValidateInlineInlineSchemaTedReceivedWebhookEventFieldDataFieldObject(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaTedReceivedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaTedReceivedWebhookEventFieldDataFieldStatementType(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataFieldWebhookOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataValue(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaUpdateCustomerRequestFieldMetadataValue(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaUpdatePaymentLinkRequestFieldPaymentMethodTypesItem(Value: TJSONValue); forward;
@@ -863,6 +886,10 @@ procedure ValidateInlineSchemaFieldErrorFieldField(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaFieldErrorFieldMessage(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaFinancialDocumentFieldExpiresAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaFinancialDocumentFieldUrl(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaForbiddenErrorFieldCode(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaForbiddenErrorFieldDetails(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaForbiddenErrorFieldMessage(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaForbiddenErrorFieldMissingPermissions(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaIssueSimulationPaymentRequestFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPaymentLinkCreatedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaPaymentLinkCreatedWebhookEventFieldData(Value: TJSONValue); forward;
@@ -1314,6 +1341,8 @@ procedure ValidateSchemaError(Value: TJSONValue); forward;
 procedure ValidateSchemaErrorResponse(Value: TJSONValue); forward;
 procedure ValidateSchemaFieldError(Value: TJSONValue); forward;
 procedure ValidateSchemaFinancialDocument(Value: TJSONValue); forward;
+procedure ValidateSchemaForbiddenError(Value: TJSONValue); forward;
+procedure ValidateSchemaForbiddenErrorResponse(Value: TJSONValue); forward;
 procedure ValidateSchemaIssueSimulationPaymentRequest(Value: TJSONValue); forward;
 procedure ValidateSchemaPaymentLink(Value: TJSONValue); forward;
 procedure ValidateSchemaPaymentLinkCreatedWebhookEvent(Value: TJSONValue); forward;
@@ -1722,6 +1751,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -1806,6 +1841,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -1867,6 +1908,12 @@ begin
   if Value = nil then Exit;
   if not (Value is TJSONNumber) then InvalidResponse;
   if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
 procedure ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
@@ -1947,6 +1994,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -2016,6 +2069,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldPaymentLinkId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -2080,6 +2139,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -2129,6 +2194,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldObject(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -2222,6 +2293,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldObject(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -2389,6 +2466,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldPaidAmountCents(Value: TJSONValue);
 var
   IntegerValue: Int64;
@@ -2469,6 +2552,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldObject(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -2653,6 +2742,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldPaymentLinkId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -2693,6 +2788,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldObject(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -2753,6 +2854,18 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldOrderReferenceCleared(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONBool) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -2766,6 +2879,13 @@ begin
   if Value = nil then Exit;
   if not (Value is TJSONNumber) then InvalidResponse;
   if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataFieldWebhookOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
 procedure ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataValue(Value: TJSONValue);
@@ -3028,6 +3148,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -3325,6 +3451,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaForbiddenErrorFieldMissingPermissionsItem(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaPaymentLinkCreatedWebhookEventFieldDataFieldChargeId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -3545,6 +3677,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldCurrency(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -3585,6 +3723,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -3692,6 +3836,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldCurrency(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -3755,6 +3905,12 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
 procedure ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldCurrency(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -3804,6 +3960,12 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeIntegrationReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeOrderReference(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
@@ -4019,6 +4181,13 @@ begin
   if Value = nil then Exit;
   if not (Value is TJSONNumber) then InvalidResponse;
   if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataFieldWebhookOrderReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
 procedure ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataValue(Value: TJSONValue);
@@ -5039,6 +5208,7 @@ begin
   ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldProviderUpdatedAt(TJSONObject(Value).GetValue('provider_updated_at'));
   ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
 end;
 
@@ -5088,6 +5258,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldFinancialAt(TJSONObject(Value).GetValue('financial_at'));
 end;
@@ -5134,6 +5305,7 @@ begin
   ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldProviderUpdatedAt(TJSONObject(Value).GetValue('provider_updated_at'));
   ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaBoletoPartialSettlementDetectedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
 end;
 
@@ -5256,6 +5428,7 @@ begin
   ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldAmountCents(TJSONObject(Value).GetValue('amount_cents'));
   ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldFailureReasonCode(TJSONObject(Value).GetValue('failure_reason_code'));
   ValidateInlineInlineSchemaChargeCanceledWebhookEventFieldDataFieldCancellationReason(TJSONObject(Value).GetValue('cancellation_reason'));
@@ -5406,6 +5579,7 @@ begin
   ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldPaymentLinkId(TJSONObject(Value).GetValue('payment_link_id'));
   ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldCustomerId(TJSONObject(Value).GetValue('customer_id'));
   ValidateInlineInlineSchemaChargeCreatedWebhookEventFieldDataFieldPaymentMethodTypes(TJSONObject(Value).GetValue('payment_method_types'));
@@ -5449,6 +5623,7 @@ begin
   ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldAmountCents(TJSONObject(Value).GetValue('amount_cents'));
   ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargeExpiredWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
 end;
 
@@ -5490,6 +5665,7 @@ begin
   ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldAmountCents(TJSONObject(Value).GetValue('amount_cents'));
   ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargeFailedWebhookEventFieldDataFieldFailureReasonCode(TJSONObject(Value).GetValue('failure_reason_code'));
 end;
@@ -5672,6 +5848,7 @@ begin
   ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldRemainingAmountCents(TJSONObject(Value).GetValue('remaining_amount_cents'));
   ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargeFullyRefundedWebhookEventFieldDataFieldFinancialAt(TJSONObject(Value).GetValue('financial_at'));
 end;
@@ -5894,6 +6071,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldCustomerId(TJSONObject(Value).GetValue('customer_id'));
   ValidateInlineInlineSchemaChargePaidWebhookEventFieldDataFieldEffectiveAt(TJSONObject(Value).GetValue('effective_at'));
@@ -5950,6 +6128,7 @@ begin
   ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldRemainingAmountCents(TJSONObject(Value).GetValue('remaining_amount_cents'));
   ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargePartiallyRefundedWebhookEventFieldDataFieldFinancialAt(TJSONObject(Value).GetValue('financial_at'));
 end;
@@ -6064,6 +6243,7 @@ begin
   ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldPaymentLinkId(TJSONObject(Value).GetValue('payment_link_id'));
   ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargePaymentInstructionsAvailableWebhookEventFieldDataFieldPixExpiresAt(TJSONObject(Value).GetValue('pix_expires_at'));
 end;
@@ -6104,6 +6284,7 @@ begin
   ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldPaymentMethod(TJSONObject(Value).GetValue('payment_method'));
   ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldPaymentLinkId(TJSONObject(Value).GetValue('payment_link_id'));
   ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargePaymentInstructionsFailedWebhookEventFieldDataFieldFailureReasonCode(TJSONObject(Value).GetValue('failure_reason_code'));
 end;
 
@@ -6358,7 +6539,9 @@ begin
   ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldId(TJSONObject(Value).GetValue('id'));
   ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldPaymentMethod(TJSONObject(Value).GetValue('payment_method'));
   ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldIntegrationReference(TJSONObject(Value).GetValue('integration_reference'));
+  ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldOrderReference(TJSONObject(Value).GetValue('order_reference'));
   ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldIntegrationReferenceCleared(TJSONObject(Value).GetValue('integration_reference_cleared'));
+  ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldOrderReferenceCleared(TJSONObject(Value).GetValue('order_reference_cleared'));
   ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldDueDate(TJSONObject(Value).GetValue('due_date'));
   ValidateInlineInlineSchemaChargeUpdatedWebhookEventFieldDataFieldChangedFields(TJSONObject(Value).GetValue('changed_fields'));
 end;
@@ -6542,8 +6725,10 @@ begin
   if Value = nil then Exit;
   if Value is TJSONNull then Exit;
   if not (Value is TJSONObject) then InvalidResponse;
+  ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataFieldWebhookOrderReference(TJSONObject(Value).GetValue('webhook_order_reference'));
   for Pair in TJSONObject(Value) do
-    ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataValue(Pair.JsonValue);
+    if (Pair.JsonString.Value <> 'webhook_order_reference') then
+      ValidateInlineInlineSchemaCreateChargeRequestFieldMetadataValue(Pair.JsonValue);
 end;
 
 procedure ValidateInlineSchemaCreateChargeRequestFieldPaymentMethod(Value: TJSONValue);
@@ -7486,6 +7671,7 @@ begin
   if (TJSONObject(Value).GetValue('blocked_delta_cents') <> nil) and (TJSONObject(Value).GetValue('currency') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('blocked_delta_cents') <> nil) and (TJSONObject(Value).GetValue('debited_amount_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('charge_integration_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
+  if (TJSONObject(Value).GetValue('charge_order_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('hold_statement_id') <> nil) and (TJSONObject(Value).GetValue('statement_id') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('hold_statement_id') <> nil) and (TJSONObject(Value).GetValue('blocked_delta_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('financial_at') <> nil) and (TJSONObject(Value).GetValue('statement_id') = nil) then InvalidResponse;
@@ -7507,6 +7693,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeIntegrationReference(TJSONObject(Value).GetValue('charge_integration_reference'));
+  ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldChargeOrderReference(TJSONObject(Value).GetValue('charge_order_reference'));
   ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldHoldStatementId(TJSONObject(Value).GetValue('hold_statement_id'));
   ValidateInlineInlineSchemaDisputeFundsDebitedWebhookEventFieldDataFieldFinancialAt(TJSONObject(Value).GetValue('financial_at'));
 end;
@@ -7787,6 +7974,38 @@ procedure ValidateInlineSchemaFinancialDocumentFieldUrl(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaForbiddenErrorFieldCode(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaForbiddenErrorFieldDetails(Value: TJSONValue);
+var
+  Item: TJSONValue;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONArray) then InvalidResponse;
+  for Item in TJSONArray(Value) do
+    ValidateSchemaFieldError(Item);
+end;
+
+procedure ValidateInlineSchemaForbiddenErrorFieldMessage(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaForbiddenErrorFieldMissingPermissions(Value: TJSONValue);
+var
+  Item: TJSONValue;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONArray) then InvalidResponse;
+  for Item in TJSONArray(Value) do
+    ValidateInlineInlineSchemaForbiddenErrorFieldMissingPermissionsItem(Item);
 end;
 
 procedure ValidateInlineSchemaIssueSimulationPaymentRequestFieldPaymentMethod(Value: TJSONValue);
@@ -8262,6 +8481,7 @@ begin
   if (TJSONObject(Value).GetValue('amount_cents') <> nil) and (TJSONObject(Value).GetValue('currency') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('currency') <> nil) and (TJSONObject(Value).GetValue('amount_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('charge_integration_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
+  if (TJSONObject(Value).GetValue('charge_order_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
   if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
@@ -8274,6 +8494,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldChargeIntegrationReference(TJSONObject(Value).GetValue('charge_integration_reference'));
+  ValidateInlineInlineSchemaRefundAcceptedWebhookEventFieldDataFieldChargeOrderReference(TJSONObject(Value).GetValue('charge_order_reference'));
 end;
 
 procedure ValidateInlineSchemaRefundAcceptedWebhookEventFieldEnvironment(Value: TJSONValue);
@@ -8314,6 +8535,7 @@ begin
   if (TJSONObject(Value).GetValue('remaining_amount_cents') <> nil) and (TJSONObject(Value).GetValue('refunded_amount_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('remaining_amount_cents') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('charge_integration_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
+  if (TJSONObject(Value).GetValue('charge_order_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('financial_at') <> nil) and (TJSONObject(Value).GetValue('statement_id') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('statement_id') <> nil) and (TJSONObject(Value).GetValue('financial_at') = nil) then InvalidResponse;
   if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
@@ -8333,6 +8555,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeIntegrationReference(TJSONObject(Value).GetValue('charge_integration_reference'));
+  ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldChargeOrderReference(TJSONObject(Value).GetValue('charge_order_reference'));
   ValidateInlineInlineSchemaRefundCompletedWebhookEventFieldDataFieldFinancialAt(TJSONObject(Value).GetValue('financial_at'));
 end;
 
@@ -8417,6 +8640,7 @@ begin
   if (TJSONObject(Value).GetValue('amount_cents') <> nil) and (TJSONObject(Value).GetValue('currency') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('currency') <> nil) and (TJSONObject(Value).GetValue('amount_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('charge_integration_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
+  if (TJSONObject(Value).GetValue('charge_order_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
   if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
@@ -8429,6 +8653,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldChargeIntegrationReference(TJSONObject(Value).GetValue('charge_integration_reference'));
+  ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldChargeOrderReference(TJSONObject(Value).GetValue('charge_order_reference'));
   ValidateInlineInlineSchemaRefundFailedWebhookEventFieldDataFieldFailureReasonCode(TJSONObject(Value).GetValue('failure_reason_code'));
 end;
 
@@ -8594,6 +8819,7 @@ begin
   if (TJSONObject(Value).GetValue('amount_cents') <> nil) and (TJSONObject(Value).GetValue('currency') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('currency') <> nil) and (TJSONObject(Value).GetValue('amount_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('charge_integration_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
+  if (TJSONObject(Value).GetValue('charge_order_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
   if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
@@ -8606,6 +8832,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldChargeIntegrationReference(TJSONObject(Value).GetValue('charge_integration_reference'));
+  ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldChargeOrderReference(TJSONObject(Value).GetValue('charge_order_reference'));
   ValidateInlineInlineSchemaRefundReconciliationRequiredWebhookEventFieldDataFieldDispatchedAt(TJSONObject(Value).GetValue('dispatched_at'));
 end;
 
@@ -8640,6 +8867,7 @@ begin
   if (TJSONObject(Value).GetValue('amount_cents') <> nil) and (TJSONObject(Value).GetValue('currency') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('currency') <> nil) and (TJSONObject(Value).GetValue('amount_cents') = nil) then InvalidResponse;
   if (TJSONObject(Value).GetValue('charge_integration_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
+  if (TJSONObject(Value).GetValue('charge_order_reference') <> nil) and (TJSONObject(Value).GetValue('charge_id') = nil) then InvalidResponse;
   if TJSONObject(Value).GetValue('object') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldObject(TJSONObject(Value).GetValue('object'));
   if TJSONObject(Value).GetValue('id') = nil then InvalidResponse;
@@ -8652,6 +8880,7 @@ begin
   if TJSONObject(Value).GetValue('currency') = nil then InvalidResponse;
   ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldCurrency(TJSONObject(Value).GetValue('currency'));
   ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeIntegrationReference(TJSONObject(Value).GetValue('charge_integration_reference'));
+  ValidateInlineInlineSchemaRefundRequestedWebhookEventFieldDataFieldChargeOrderReference(TJSONObject(Value).GetValue('charge_order_reference'));
 end;
 
 procedure ValidateInlineSchemaRefundRequestedWebhookEventFieldEnvironment(Value: TJSONValue);
@@ -9016,8 +9245,10 @@ begin
   if Value = nil then Exit;
   if Value is TJSONNull then Exit;
   if not (Value is TJSONObject) then InvalidResponse;
+  ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataFieldWebhookOrderReference(TJSONObject(Value).GetValue('webhook_order_reference'));
   for Pair in TJSONObject(Value) do
-    ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataValue(Pair.JsonValue);
+    if (Pair.JsonString.Value <> 'webhook_order_reference') then
+      ValidateInlineInlineSchemaUpdateChargeRequestFieldMetadataValue(Pair.JsonValue);
 end;
 
 procedure ValidateInlineSchemaUpdateChargeRequestFieldTitle(Value: TJSONValue);
@@ -12018,6 +12249,26 @@ begin
   ValidateInlineSchemaFinancialDocumentFieldUrl(TJSONObject(Value).GetValue('url'));
   if TJSONObject(Value).GetValue('expires_at') = nil then InvalidResponse;
   ValidateInlineSchemaFinancialDocumentFieldExpiresAt(TJSONObject(Value).GetValue('expires_at'));
+end;
+
+procedure ValidateSchemaForbiddenError(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONObject) then InvalidResponse;
+  ValidateInlineSchemaForbiddenErrorFieldMissingPermissions(TJSONObject(Value).GetValue('missing_permissions'));
+  if TJSONObject(Value).GetValue('code') = nil then InvalidResponse;
+  ValidateInlineSchemaForbiddenErrorFieldCode(TJSONObject(Value).GetValue('code'));
+  if TJSONObject(Value).GetValue('message') = nil then InvalidResponse;
+  ValidateInlineSchemaForbiddenErrorFieldMessage(TJSONObject(Value).GetValue('message'));
+  ValidateInlineSchemaForbiddenErrorFieldDetails(TJSONObject(Value).GetValue('details'));
+end;
+
+procedure ValidateSchemaForbiddenErrorResponse(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONObject) then InvalidResponse;
+  if TJSONObject(Value).GetValue('error') = nil then InvalidResponse;
+  ValidateSchemaForbiddenError(TJSONObject(Value).GetValue('error'));
 end;
 
 procedure ValidateSchemaIssueSimulationPaymentRequest(Value: TJSONValue);
