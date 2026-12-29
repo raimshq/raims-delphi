@@ -917,7 +917,7 @@ var
   Response: TRaimsResponse;
 begin
   if Params = nil then raise EArgumentNilException.Create('Params');
-  Response := FRequestor.Request('POST', '/v1/payment_links', '/v1/payment_links', nil, Params, Options, [200, 201]);
+  Response := FRequestor.Request('POST', '/v1/payment_links', '/v1/payment_links', nil, Params, Options, [201]);
   RaimsValidateResponse('CreatePaymentLink', Response);
   Result := TPaymentLink.Create(Response);
 end;
