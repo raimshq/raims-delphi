@@ -756,10 +756,14 @@ procedure ValidateInlineSchemaCreateCustomerRequestFieldStreetNumber(Value: TJSO
 procedure ValidateInlineSchemaCreateCustomerRequestFieldTaxId(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreateCustomerRequestFieldUf(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreateCustomerRequestFieldZipCode(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldCancelRedirectUrl(Value: TJSONValue); forward;
-procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldChargeId(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldDescription(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldDueDate(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldExternalReference(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldPaymentMethodTypes(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldSuccessRedirectUrl(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldTitle(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreateRefundRequestFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreateRefundRequestFieldDescription(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaCreateWebhookRequestFieldEvents(Value: TJSONValue); forward;
@@ -6938,6 +6942,15 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldAmountCents(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
 procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldCancelRedirectUrl(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -6945,9 +6958,26 @@ begin
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
-procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldChargeId(Value: TJSONValue);
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldDescription(Value: TJSONValue);
 begin
   if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldDueDate(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldExternalReference(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
@@ -6966,6 +6996,12 @@ procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldSuccessRedirectUrl(Va
 begin
   if Value = nil then Exit;
   if Value is TJSONNull then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaCreatePaymentLinkRequestFieldTitle(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
@@ -8065,6 +8101,7 @@ end;
 procedure ValidateInlineSchemaPaymentLinkDetailsFieldChargeId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
@@ -8195,6 +8232,7 @@ end;
 procedure ValidateInlineSchemaPaymentLinkFieldChargeId(Value: TJSONValue);
 begin
   if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
 end;
 
@@ -11840,8 +11878,14 @@ procedure ValidateSchemaCreatePaymentLinkRequest(Value: TJSONValue);
 begin
   if Value = nil then Exit;
   if not (Value is TJSONObject) then InvalidResponse;
-  if TJSONObject(Value).GetValue('charge_id') = nil then InvalidResponse;
-  ValidateInlineSchemaCreatePaymentLinkRequestFieldChargeId(TJSONObject(Value).GetValue('charge_id'));
+  if TJSONObject(Value).GetValue('amount_cents') = nil then InvalidResponse;
+  ValidateInlineSchemaCreatePaymentLinkRequestFieldAmountCents(TJSONObject(Value).GetValue('amount_cents'));
+  if TJSONObject(Value).GetValue('due_date') = nil then InvalidResponse;
+  ValidateInlineSchemaCreatePaymentLinkRequestFieldDueDate(TJSONObject(Value).GetValue('due_date'));
+  if TJSONObject(Value).GetValue('title') = nil then InvalidResponse;
+  ValidateInlineSchemaCreatePaymentLinkRequestFieldTitle(TJSONObject(Value).GetValue('title'));
+  ValidateInlineSchemaCreatePaymentLinkRequestFieldDescription(TJSONObject(Value).GetValue('description'));
+  ValidateInlineSchemaCreatePaymentLinkRequestFieldExternalReference(TJSONObject(Value).GetValue('external_reference'));
   ValidateInlineSchemaCreatePaymentLinkRequestFieldSuccessRedirectUrl(TJSONObject(Value).GetValue('success_redirect_url'));
   ValidateInlineSchemaCreatePaymentLinkRequestFieldCancelRedirectUrl(TJSONObject(Value).GetValue('cancel_redirect_url'));
   ValidateInlineSchemaCreatePaymentLinkRequestFieldPaymentMethodTypes(TJSONObject(Value).GetValue('payment_method_types'));
@@ -13797,7 +13841,6 @@ begin
       else if OperationId = 'CreatePaymentLink' then
       begin
         case Response.Metadata.StatusCode of
-          200: ValidateSchemaPaymentLink(Data);
           201: ValidateSchemaPaymentLink(Data);
         else
           InvalidResponse;

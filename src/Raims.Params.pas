@@ -125,8 +125,18 @@ type
 
   TCreatePaymentLinkParams = class(TRaimsParams)
   public
-    function SetChargeId(const Value: string): TCreatePaymentLinkParams;
-    function UnsetChargeId: TCreatePaymentLinkParams;
+    function SetAmountCents(const Value: Int64): TCreatePaymentLinkParams;
+    function UnsetAmountCents: TCreatePaymentLinkParams;
+    function SetDueDate(const Value: Int64): TCreatePaymentLinkParams;
+    function UnsetDueDate: TCreatePaymentLinkParams;
+    function SetTitle(const Value: string): TCreatePaymentLinkParams;
+    function UnsetTitle: TCreatePaymentLinkParams;
+    function SetDescription(const Value: string): TCreatePaymentLinkParams;
+    function SetDescriptionNull: TCreatePaymentLinkParams;
+    function UnsetDescription: TCreatePaymentLinkParams;
+    function SetExternalReference(const Value: string): TCreatePaymentLinkParams;
+    function SetExternalReferenceNull: TCreatePaymentLinkParams;
+    function UnsetExternalReference: TCreatePaymentLinkParams;
     function SetSuccessRedirectUrl(const Value: string): TCreatePaymentLinkParams;
     function SetSuccessRedirectUrlNull: TCreatePaymentLinkParams;
     function UnsetSuccessRedirectUrl: TCreatePaymentLinkParams;
@@ -1151,15 +1161,75 @@ begin
   Result := Self;
 end;
 
-function TCreatePaymentLinkParams.SetChargeId(const Value: string): TCreatePaymentLinkParams;
+function TCreatePaymentLinkParams.SetAmountCents(const Value: Int64): TCreatePaymentLinkParams;
 begin
-  SetString('charge_id', Value);
+  SetInt64('amount_cents', Value);
   Result := Self;
 end;
 
-function TCreatePaymentLinkParams.UnsetChargeId: TCreatePaymentLinkParams;
+function TCreatePaymentLinkParams.UnsetAmountCents: TCreatePaymentLinkParams;
 begin
-  Unset('charge_id');
+  Unset('amount_cents');
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.SetDueDate(const Value: Int64): TCreatePaymentLinkParams;
+begin
+  SetInt64('due_date', Value);
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.UnsetDueDate: TCreatePaymentLinkParams;
+begin
+  Unset('due_date');
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.SetTitle(const Value: string): TCreatePaymentLinkParams;
+begin
+  SetString('title', Value);
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.UnsetTitle: TCreatePaymentLinkParams;
+begin
+  Unset('title');
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.SetDescription(const Value: string): TCreatePaymentLinkParams;
+begin
+  SetString('description', Value);
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.SetDescriptionNull: TCreatePaymentLinkParams;
+begin
+  SetNull('description');
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.UnsetDescription: TCreatePaymentLinkParams;
+begin
+  Unset('description');
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.SetExternalReference(const Value: string): TCreatePaymentLinkParams;
+begin
+  SetString('external_reference', Value);
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.SetExternalReferenceNull: TCreatePaymentLinkParams;
+begin
+  SetNull('external_reference');
+  Result := Self;
+end;
+
+function TCreatePaymentLinkParams.UnsetExternalReference: TCreatePaymentLinkParams;
+begin
+  Unset('external_reference');
   Result := Self;
 end;
 

@@ -34,7 +34,7 @@ Generated from the pinned public API contract. Amounts use integer cents; dates 
 | `Customers.DeleteBatch` | `DELETE /v1/customers` | `TRemoveCustomersParams` | `TCustomerBatchDeleted` | 200 | Yes |
 | `Disputes.List` | `GET /v1/disputes` | `TListDisputesParams` | `TDisputeListResponse` | 200 | No |
 | `Disputes.Retrieve` | `GET /v1/disputes/{id}` | `none` | `TDispute` | 200 | No |
-| `PaymentLinks.Create` | `POST /v1/payment_links` | `TCreatePaymentLinkParams` | `TPaymentLink` | 200, 201 | Yes |
+| `PaymentLinks.Create` | `POST /v1/payment_links` | `TCreatePaymentLinkParams` | `TPaymentLink` | 201 | Yes |
 | `PaymentLinks.List` | `GET /v1/payment_links` | `TListPaymentLinksParams` | `TPaymentLinkListResponse` | 200 | No |
 | `PaymentLinks.Retrieve` | `GET /v1/payment_links/{id}` | `none` | `TPaymentLinkDetails` | 200 | No |
 | `PaymentLinks.Update` | `PATCH /v1/payment_links/{id}` | `TUpdatePaymentLinkParams` | `TPaymentLink` | 200 | Yes |
