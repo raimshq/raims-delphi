@@ -22,6 +22,7 @@ Generated from the pinned public API contract. Amounts use integer cents; dates 
 | `Charges.RetrievePayment` | `GET /v1/charges/{id}/payment` | `none` | `TPaymentReceipt` | 200 | No |
 | `Charges.RetrieveReceipt` | `GET /v1/charges/{id}/receipt` | `none` | `TFinancialDocument` | 200 | No |
 | `Charges.RetrieveBoleto` | `GET /v1/charges/{id}/boleto` | `none` | `TFinancialDocument` | 200 | No |
+| `Charges.RetrieveBoletoLimits` | `GET /v1/charges/boleto/limits` | `none` | `TBoletoLimits` | 200 | No |
 | `Charges.CreateRefund` | `POST /v1/charges/{id}/refunds` | `TCreateRefundParams` | `TRefund` | 200, 202 | Yes |
 | `Charges.ListRefunds` | `GET /v1/charges/{id}/refunds` | `TListChargeRefundsParams` | `TRefundListResponse` | 200 | No |
 | `Charges.RetrieveRefundEligibility` | `GET /v1/charges/{id}/refund_eligibility` | `none` | `TRefundEligibility` | 200 | No |
