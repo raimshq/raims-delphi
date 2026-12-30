@@ -6,7 +6,7 @@ unit Raims.Constants;
 interface
 
 const
-  RaimsSdkVersion = '0.7.0';
+  RaimsSdkVersion = '0.8.0';
   AccountContextAmountUnitCents = 'cents';
   AccountContextBusinessTimezoneAmericaSaoPaulo = 'America/Sao_Paulo';
   AccountContextCompanyStatusActive = 'active';

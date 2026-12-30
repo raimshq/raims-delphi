@@ -64,6 +64,12 @@ procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldO
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldOrderReference(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldPaymentMethod(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldProviderUpdatedAt(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldConsumed(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldMonth(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldMonthlyLimit(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldPeriodEndsAt(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldRemaining(Value: TJSONValue); forward;
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldReserved(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldConfirmedAmountCents(Value: TJSONValue); forward;
 procedure ValidateInlineInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldDataFieldCreditDeltaCents(Value: TJSONValue); forward;
@@ -551,6 +557,13 @@ procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldData(Value: TJSO
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldId(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldType(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoLimitsFieldLimits(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldConsumed(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldMonth(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldMonthlyLimit(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldPeriodEndsAt(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldRemaining(Value: TJSONValue); forward;
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldReserved(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldCreatedAt(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldData(Value: TJSONValue); forward;
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldEnvironment(Value: TJSONValue); forward;
@@ -1282,6 +1295,8 @@ procedure ValidateSchemaBalanceForecast(Value: TJSONValue); forward;
 procedure ValidateSchemaBalanceHoldCreatedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBalanceHoldReleasedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBoletoCompensatedWebhookEvent(Value: TJSONValue); forward;
+procedure ValidateSchemaBoletoLimits(Value: TJSONValue); forward;
+procedure ValidateSchemaBoletoMonthLimits(Value: TJSONValue); forward;
 procedure ValidateSchemaBoletoOverpaymentReceivedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaBoletoPartialSettlementDetectedWebhookEvent(Value: TJSONValue); forward;
 procedure ValidateSchemaCharge(Value: TJSONValue); forward;
@@ -1768,6 +1783,57 @@ begin
 end;
 
 procedure ValidateInlineInlineSchemaBoletoCompensatedWebhookEventFieldDataFieldProviderUpdatedAt(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldConsumed(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldMonth(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldMonthlyLimit(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldPeriodEndsAt(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldRemaining(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldReserved(Value: TJSONValue);
 var
   IntegerValue: Int64;
 begin
@@ -5232,6 +5298,76 @@ procedure ValidateInlineSchemaBoletoCompensatedWebhookEventFieldType(Value: TJSO
 begin
   if Value = nil then Exit;
   if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaBoletoLimitsFieldLimits(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if Value is TJSONNull then Exit;
+  if not (Value is TJSONObject) then InvalidResponse;
+  if TJSONObject(Value).GetValue('month') = nil then InvalidResponse;
+  ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldMonth(TJSONObject(Value).GetValue('month'));
+  if TJSONObject(Value).GetValue('monthly_limit') = nil then InvalidResponse;
+  ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldMonthlyLimit(TJSONObject(Value).GetValue('monthly_limit'));
+  if TJSONObject(Value).GetValue('reserved') = nil then InvalidResponse;
+  ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldReserved(TJSONObject(Value).GetValue('reserved'));
+  if TJSONObject(Value).GetValue('consumed') = nil then InvalidResponse;
+  ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldConsumed(TJSONObject(Value).GetValue('consumed'));
+  if TJSONObject(Value).GetValue('remaining') = nil then InvalidResponse;
+  ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldRemaining(TJSONObject(Value).GetValue('remaining'));
+  if TJSONObject(Value).GetValue('period_ends_at') = nil then InvalidResponse;
+  ValidateInlineInlineSchemaBoletoLimitsFieldLimitsFieldPeriodEndsAt(TJSONObject(Value).GetValue('period_ends_at'));
+end;
+
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldConsumed(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldMonth(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not RaimsIsJsonString(Value) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldMonthlyLimit(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldPeriodEndsAt(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldRemaining(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
+end;
+
+procedure ValidateInlineSchemaBoletoMonthLimitsFieldReserved(Value: TJSONValue);
+var
+  IntegerValue: Int64;
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONNumber) then InvalidResponse;
+  if not TryStrToInt64(Value.Value, IntegerValue) then InvalidResponse;
 end;
 
 procedure ValidateInlineSchemaBoletoOverpaymentReceivedWebhookEventFieldCreatedAt(Value: TJSONValue);
@@ -11248,6 +11384,32 @@ begin
   ValidateInlineSchemaBoletoCompensatedWebhookEventFieldData(TJSONObject(Value).GetValue('data'));
 end;
 
+procedure ValidateSchemaBoletoLimits(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONObject) then InvalidResponse;
+  if TJSONObject(Value).GetValue('limits') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoLimitsFieldLimits(TJSONObject(Value).GetValue('limits'));
+end;
+
+procedure ValidateSchemaBoletoMonthLimits(Value: TJSONValue);
+begin
+  if Value = nil then Exit;
+  if not (Value is TJSONObject) then InvalidResponse;
+  if TJSONObject(Value).GetValue('month') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoMonthLimitsFieldMonth(TJSONObject(Value).GetValue('month'));
+  if TJSONObject(Value).GetValue('monthly_limit') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoMonthLimitsFieldMonthlyLimit(TJSONObject(Value).GetValue('monthly_limit'));
+  if TJSONObject(Value).GetValue('reserved') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoMonthLimitsFieldReserved(TJSONObject(Value).GetValue('reserved'));
+  if TJSONObject(Value).GetValue('consumed') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoMonthLimitsFieldConsumed(TJSONObject(Value).GetValue('consumed'));
+  if TJSONObject(Value).GetValue('remaining') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoMonthLimitsFieldRemaining(TJSONObject(Value).GetValue('remaining'));
+  if TJSONObject(Value).GetValue('period_ends_at') = nil then InvalidResponse;
+  ValidateInlineSchemaBoletoMonthLimitsFieldPeriodEndsAt(TJSONObject(Value).GetValue('period_ends_at'));
+end;
+
 procedure ValidateSchemaBoletoOverpaymentReceivedWebhookEvent(Value: TJSONValue);
 begin
   if Value = nil then Exit;
@@ -13712,6 +13874,14 @@ begin
       begin
         case Response.Metadata.StatusCode of
           200: ValidateSchemaBalance(Data);
+        else
+          InvalidResponse;
+        end;
+      end
+      else if OperationId = 'GetBoletoLimits' then
+      begin
+        case Response.Metadata.StatusCode of
+          200: ValidateSchemaBoletoLimits(Data);
         else
           InvalidResponse;
         end;

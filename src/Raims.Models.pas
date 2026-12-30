@@ -20,6 +20,8 @@ type
   TBalanceHoldCreatedWebhookEvent = class;
   TBalanceHoldReleasedWebhookEvent = class;
   TBoletoCompensatedWebhookEvent = class;
+  TBoletoLimits = class;
+  TBoletoMonthLimits = class;
   TBoletoOverpaymentReceivedWebhookEvent = class;
   TBoletoPartialSettlementDetectedWebhookEvent = class;
   TCharge = class;
@@ -302,6 +304,30 @@ type
     property CreatedAt: string read ReadCreatedAt;
     property Environment: string read ReadEnvironment;
     property Data: TJSONObject read ReadData;
+  end;
+
+  TBoletoLimits = class(TRaimsResource)
+  private
+    function ReadLimits: TBoletoMonthLimits;
+  public
+    property Limits: TBoletoMonthLimits read ReadLimits;
+  end;
+
+  TBoletoMonthLimits = class(TRaimsResource)
+  private
+    function ReadMonth: string;
+    function ReadMonthlyLimit: Int64;
+    function ReadReserved: Int64;
+    function ReadConsumed: Int64;
+    function ReadRemaining: Int64;
+    function ReadPeriodEndsAt: Int64;
+  public
+    property Month: string read ReadMonth;
+    property MonthlyLimit: Int64 read ReadMonthlyLimit;
+    property Reserved: Int64 read ReadReserved;
+    property Consumed: Int64 read ReadConsumed;
+    property Remaining: Int64 read ReadRemaining;
+    property PeriodEndsAt: Int64 read ReadPeriodEndsAt;
   end;
 
   TBoletoOverpaymentReceivedWebhookEvent = class(TRaimsResource)
@@ -2516,6 +2542,47 @@ end;
 function TBoletoCompensatedWebhookEvent.ReadData: TJSONObject;
 begin
   Result := GetObject('data');
+end;
+
+function TBoletoLimits.ReadLimits: TBoletoMonthLimits;
+var
+  Value: TJSONObject;
+begin
+  Value := GetObject('limits');
+  if Value = nil then
+    Result := nil
+  else
+    Result := TBoletoMonthLimits.Create(Value);
+end;
+
+function TBoletoMonthLimits.ReadMonth: string;
+begin
+  Result := GetString('month');
+end;
+
+function TBoletoMonthLimits.ReadMonthlyLimit: Int64;
+begin
+  Result := GetInt64('monthly_limit');
+end;
+
+function TBoletoMonthLimits.ReadReserved: Int64;
+begin
+  Result := GetInt64('reserved');
+end;
+
+function TBoletoMonthLimits.ReadConsumed: Int64;
+begin
+  Result := GetInt64('consumed');
+end;
+
+function TBoletoMonthLimits.ReadRemaining: Int64;
+begin
+  Result := GetInt64('remaining');
+end;
+
+function TBoletoMonthLimits.ReadPeriodEndsAt: Int64;
+begin
+  Result := GetInt64('period_ends_at');
 end;
 
 function TBoletoOverpaymentReceivedWebhookEvent.ReadId: string;

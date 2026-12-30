@@ -60,6 +60,8 @@ type
     function RetrieveReceipt(const AId: string; const Options: TRaimsRequestOptions): TFinancialDocument; overload;
     function RetrieveBoleto(const AId: string): TFinancialDocument; overload;
     function RetrieveBoleto(const AId: string; const Options: TRaimsRequestOptions): TFinancialDocument; overload;
+    function RetrieveBoletoLimits: TBoletoLimits; overload;
+    function RetrieveBoletoLimits(const Options: TRaimsRequestOptions): TBoletoLimits; overload;
     function CreateRefund(const AId: string; Params: TCreateRefundParams): TRefund; overload;
     function CreateRefund(const AId: string; Params: TCreateRefundParams; const Options: TRaimsRequestOptions): TRefund; overload;
     function ListRefunds(const AId: string; Params: TListChargeRefundsParams): TRefundListResponse; overload;
@@ -581,6 +583,20 @@ begin
   Response := FRequestor.Request('GET', '/v1/charges/{id}/boleto', StringReplace('/v1/charges/{id}/boleto', '{id}', RaimsEncodePathSegment(AId), [rfReplaceAll]), nil, nil, Options, [200]);
   RaimsValidateResponse('GetChargeBoleto', Response);
   Result := TFinancialDocument.Create(Response);
+end;
+
+function TChargesService.RetrieveBoletoLimits: TBoletoLimits;
+begin
+  Result := RetrieveBoletoLimits(TRaimsRequestOptions.Default);
+end;
+
+function TChargesService.RetrieveBoletoLimits(const Options: TRaimsRequestOptions): TBoletoLimits;
+var
+  Response: TRaimsResponse;
+begin
+  Response := FRequestor.Request('GET', '/v1/charges/boleto/limits', '/v1/charges/boleto/limits', nil, nil, Options, [200]);
+  RaimsValidateResponse('GetBoletoLimits', Response);
+  Result := TBoletoLimits.Create(Response);
 end;
 
 function TChargesService.CreateRefund(const AId: string; Params: TCreateRefundParams): TRefund;
